@@ -1,0 +1,536 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior:smooth;
+}
+
+body {
+    min-height: 100vh;
+    height: auto;
+    overflow-x: hidden;
+    font-family: Arial, sans-serif;
+}
+header {
+    position: relative;
+    width: 100%;
+    height: 93vh;
+    overflow: hidden;
+}
+header img {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    filter: blur(2px) brightness(65%);
+    transform: scale(1.02);
+}
+.intro {
+    position: absolute;
+    top: 22%;
+    left: 3%;
+    text-align: center;
+    color: white;
+    font-size: 22px;
+    width: 35%;
+}
+.intro h1 {
+    font-size: 85px;
+    line-height: 0.95;
+    margin-bottom: 25px;
+}
+.h3 {
+    font-size: 50px;
+    color: #9D00FF;
+}
+.intro p {
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+.intro #Explore, #Contact {
+    padding: 12px 20px;
+    display:inline-block;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 15px;
+    background-color: rgb(54, 11, 75);
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 25px;
+    margin-right: 10px;
+    transition: transform 0.8s ease,color 0.3s ease;
+}
+#Explore:hover,#Contact:hover{
+    transform: scale(1.1);
+    color:rgb(0, 0, 0);
+}
+#Explore:active,#Contact:active{
+    transform: scale(0.96);
+    color: white;
+    background-color: rgb(35, 6, 50);
+}
+#join-me {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+.social-icons {
+    display: flex;
+    height: 35px;
+    width: 200px;
+    gap: 20px;
+    position: absolute;
+    top: 86%;
+    left: 14%;
+    transition: opacity 0.3s ease;
+}
+
+.social-icons img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+    border-radius: 50%;
+    filter: brightness(100%);
+}
+
+.social-icons img:hover{
+    opacity: 0.8;
+}
+.social-icons img:active{
+    opacity: 1;
+}
+.main1 {
+    display: grid;
+    grid-template-columns: 1fr 2fr 2fr;
+    align-items: center;
+    gap: 35px;
+    min-height: 60vh;
+    padding: 50px;
+    width: 100%;
+}
+
+.about-image {
+    width: 100%;
+    height: 350px;
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+}
+
+.about-content {
+    width: 100%;
+}
+
+#about-me {
+    background-color: rgb(191, 50, 201);
+    width: 130px;
+    padding: 7px;
+    text-align: center;
+    border-radius: 20px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.about-content h3 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.about-description {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.about-list {
+    font-size: 17px;
+    margin-top: 20px;
+    list-style: none;
+    overflow-wrap: anywhere;
+}
+
+.about-list li {
+    margin-bottom: 15px;
+}
+
+.about-list i {
+    color: rgb(191, 50, 201);
+    width: 25px;
+}
+
+.project-container {
+    width: 100%;
+    min-width: 0;
+}
+
+.project {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.project-box {
+    min-height: 150px;
+    color: white;
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: none;
+}
+
+.project-box i {
+    font-size: 30px;
+    color: aqua;
+    margin-bottom: 12px;
+}
+
+.project-box h3 {
+    margin-bottom: 8px;
+    font-size: 20px;
+    overflow-wrap: anywhere;
+}
+
+.main2 {
+    padding: 50px;
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main2 {
+    text-align: center;
+    align-items: center;
+}
+
+#skill-top {
+    background-color: rgb(191, 50, 201);
+    padding: 10px 25px;
+    border-radius: 20px;
+    color: white;
+    margin-bottom: 17px;
+}
+
+.main2 h3 {
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+
+.skills {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-between;
+    padding: 0px 250px;
+    gap: 20px;
+}
+
+.skills .icons {
+    box-shadow: 0 2px 6px rgba(54, 11, 75, 0.3);
+    padding: 20px 10px;
+    flex: 1;
+    font-size: 23px;
+}
+
+.skills p {
+    margin-top: 10px;
+}
+
+.main3 {
+    text-align: center;
+    align-items: center;
+    padding: 50px;
+    width: 100%;
+    height: 110vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main3 p {
+    background-color: rgb(191, 50, 201);
+    padding: 10px 5px;
+    border-radius: 20px;
+    color: white;
+    margin-bottom: 17px;
+    width: 15%;
+    text-align: center;
+}
+
+.main3 h3 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 25px;
+    width: 100%;
+}
+
+.main3 {
+    width: 100%;
+    padding: 50px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.main3 p {
+    background-color: rgb(191, 50, 201);
+    padding: 10px 25px;
+    border-radius: 20px;
+    color: white;
+    margin-bottom: 17px;
+    width: fit-content;
+}
+
+.main3 h3 {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 25px;
+    width: 100%;
+    text-align: center;
+}
+
+.project1,
+.project2,
+.project3,
+.project4 {
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 2px 8px rgba(54, 11, 75, 0.2);
+    overflow: hidden;
+    display: flex;
+    padding: 14px;
+    flex-direction: column;
+    cursor:pointer;
+   transition:box-shadow 0.3s ease;
+}
+.project1:hover,
+.project2:hover,
+.project3:hover,
+.project4:hover{
+     box-shadow: 8px 8px 8px rgba(0, 0, 0, 0.15);
+}
+.projects .image {
+    width: 100%;
+    overflow: hidden;
+    margin-bottom: 5px;
+}
+.projects .image img {
+    width: 100%;
+    height: 220px;
+    object-fit: fill;
+    display: block;
+    border-radius: 14px;
+}
+.projects .text {
+    padding: 20px;
+    flex: 1;
+}
+.projects h4 {
+    font-size: 22px;
+    color: #150315;
+    margin-bottom: 10px;
+}
+
+.projects p {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.6;
+    background: none;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}
+#explore {
+  padding: 10px 25px;
+  border-radius: 15px;
+  margin-top: 15px;
+  cursor: pointer;
+  border: none;
+  background-color: blueviolet;
+  color: white;
+  font-size: 15px;
+  transition: transform 0.2s ease, opacity 0.2s ease, background-color 0.15s ease;
+}
+
+#explore:hover {
+  transform: scale(1.08);
+  opacity: 0.85;
+}
+
+#explore:active {
+  background-color:rgb(204, 161, 227);
+  opacity: 1;
+  transform: scale(0.98);
+}
+
+.main4 {
+    padding: 50px 200px;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+#language-top {
+    font-size: 30px;
+}
+
+#education-top {
+    font-size: 30px;
+}
+
+.main4 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    padding: 60px 8%;
+}
+
+.div1, .div2 {
+    flex: 1;
+    padding: 30px;
+    box-shadow: 0 2px 8px rgba(54, 11, 75, 0.2);
+    border-radius: 15px;
+    color: white;
+}
+
+.div1 i, .div2 i {
+    font-size: 30px;
+    color: #1730f1;
+    margin-bottom: 15px;
+}
+
+.div1 h2, .div2 h2 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #94a3b8;
+    margin-bottom: 25px;
+}
+
+.language {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+}
+
+.level {
+    color: white;
+    font-size: 14px;
+}
+
+.education {
+    padding: 15px;
+    margin-bottom: 12px;
+    border-left: 4px solid #d155f7;
+    border-radius: 8px;
+}
+
+.education h3 {
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.education p {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.status, .grade {
+    font-size: 13px;
+    color: white;
+}
+
+.bottom {
+    background-color: rgb(122, 86, 215);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    padding: 50px;
+}
+
+.bottom .div {
+    flex: 1;
+}
+
+.bottom .divx {
+    color: white;
+    line-height: 2;
+}
+
+.bottom .divx ul {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.bottom .divx h2 {
+    font-size: 30px;
+}
+
+.bottom .divy form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.bottom input {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.bottom button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    color: white;
+    background-color: rgb(156, 90, 217);
+    cursor: pointer;
+}
+
+.bottom .divz img {
+    width: 100%;
+    max-width: 300px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+}
